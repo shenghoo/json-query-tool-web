@@ -131,6 +131,6 @@ GitHub: [URL]
 ## AdSense 接入状态
 
 - **状态**: 待接入
-- **ca-pub**: 待填写（需申先生提供）
-- **ad-slot**: 待填写（需申先生提供）
+- **ca-pub**: 待填写（从 Google AdSense 获取）
+- **ad-slot**: 待填写（从 Google AdSense 获取）
 - **占位标记已存在于 index.html 中**，搜索 `adsbygoogle` 可快速定位

@@ -24,7 +24,7 @@
 
 **https://shenghoo.github.io/json-query-tool-web/**
 
-> ⚠️ 部署待完成，需申先生授权 GitHub PAT `repo` 权限
+> ⚠️ 部署已完成，GitHub Pages 已上线
 
 ## 文件结构
 
